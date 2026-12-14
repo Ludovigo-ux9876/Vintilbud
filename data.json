@@ -1,7 +1,7 @@
 {
   "example": false,
-  "dateLabel": "Søndag 13. december 2026",
-  "headline": "10 gode Bourgogne-tilbud er fundet hos 5 forhandlere; bedst er Jean-Michel Gaunoux Volnay 1er Cru Clos des Chênes 2016 til 395 kr. (før 705 kr.) hos Vinova.",
+  "dateLabel": "Mandag 14. december 2026",
+  "headline": "10 gode Bourgogne-tilbud er fundet hos 6 forhandlere; bedst er Jean-Michel Gaunoux Volnay 1er Cru Clos des Chênes 2016 til 395 kr. (før 705 kr.) hos Vinova.",
   "offers": [
     {
       "producer": "Domaine Jean-Michel Gaunoux",
@@ -11,14 +11,31 @@
       "colour": "rod",
       "offerPrice": "395,00 kr.",
       "normalPrice": "705,00 kr.",
-      "priceNote": "pr. flaske",
+      "priceNote": "pr. flaske ved køb af 1",
       "discountPct": 44,
       "minPurchase": "1 flaske",
       "validUntil": "Ikke oplyst",
       "retailer": "Vinova",
       "url": "https://vinova.dk/vin/jean-michel-gaunoux-volnay-1er-cru-clos-des-chenes-2016/",
       "image": "https://vinova.dk/wp-content/uploads/2021/06/10015005.png",
-      "why": "Moden Premier Cru fra en af Volnays bedste marker til næsten halv pris – på lager og klar til at drikke nu."
+      "why": "Moden Premier Cru fra en af Volnays bedste marker til 44 % under normalpris – på lager og klar til at drikke nu."
+    },
+    {
+      "producer": "Maison Louis Jadot",
+      "wine": "Beaune 1er Cru Aux Cras",
+      "appellation": "Beaune 1er Cru",
+      "vintage": "2020",
+      "colour": "rod",
+      "offerPrice": "399 kr.",
+      "normalPrice": "689 kr.",
+      "priceNote": "pr. flaske; K&S skriver 'Spar 42%'",
+      "discountPct": 42,
+      "minPurchase": "1 flaske",
+      "validUntil": "Ikke oplyst",
+      "retailer": "Kjær & Sommerfeldt",
+      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-2020/p-1030724/",
+      "image": "https://cdn.kjaersommerfeldt.dk/products/1030724/rodvin-frankrig-maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-front.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
+      "why": "Premier Cru fra stærk 2020-årgang til under 400 kr.; forhandleren angiver 94 point fra James Suckling."
     },
     {
       "producer": "Domaine Nicolas Rossignol",
@@ -35,7 +52,7 @@
       "retailer": "Laudrup Vin",
       "url": "https://laudrup.dk/nicolas-rossignol-volnay-1-cru-mitants",
       "image": "https://laudrup.dk/cdn/shop/files/001-001-NicolasRossignolVolnay1.CruMitants.png?v=1789377861",
-      "why": "Anerkendt Volnay-producent og stærk 2022-årgang med over 500 kr. i besparelse; kun 25 flasker tilbage ifølge siden."
+      "why": "Anerkendt Volnay-producent og stærk 2022-årgang med over 500 kr. i besparelse pr. flaske."
     },
     {
       "producer": "Domaine François Gaunoux",
@@ -52,57 +69,23 @@
       "retailer": "Theis Vine",
       "url": "https://www.theis-vine.dk/products/meursault-clos-le-meix-tavaux-domaine-francois-gaunoux?variant=63223529931139",
       "image": "https://www.theis-vine.dk/cdn/shop/files/72511.png?v=1793821061&width=400",
-      "why": "Meursault fra et klassisk domæne med den største rabat på hvid Bourgogne i dette udvalg."
-    },
-    {
-      "producer": "Maison Louis Jadot",
-      "wine": "Beaune 1er Cru Aux Cras",
-      "appellation": "Beaune 1er Cru",
-      "vintage": "2020",
-      "colour": "rod",
-      "offerPrice": "399 kr.",
-      "normalPrice": "689 kr.",
-      "priceNote": "pr. flaske; James Suckling 94 point ifølge Kjær & Sommerfeldt",
-      "discountPct": 42,
-      "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst",
-      "retailer": "Kjær & Sommerfeldt",
-      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-2020/p-1030724/",
-      "image": "https://cdn.kjaersommerfeldt.dk/products/1030724/rodvin-frankrig-maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-front.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
       "why": ""
     },
     {
-      "producer": "Maison Louis Jadot",
-      "wine": "Volnay 1er Cru",
-      "appellation": "Volnay 1er Cru",
-      "vintage": "2019",
-      "colour": "rod",
-      "offerPrice": "399 kr.",
-      "normalPrice": "699 kr.",
-      "priceNote": "pr. flaske",
-      "discountPct": 43,
+      "producer": "Paul Gauffroy",
+      "wine": "Saint-Romain Blanc",
+      "appellation": "Saint-Romain",
+      "vintage": "2024",
+      "colour": "hvid",
+      "offerPrice": "245,00 kr.",
+      "normalPrice": "489,00 kr.",
+      "priceNote": "pr. flaske; Laudrup skriver 'SPAR 50%'",
+      "discountPct": 50,
       "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst",
-      "retailer": "Kjær & Sommerfeldt",
-      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/maison-louis-jadot-volnay-1-cru-bourgogne-cote-de-beaune-2019/p-1029195/",
-      "image": "https://cdn.kjaersommerfeldt.dk/products/1029195/rodvin-frankrig-maison-louis-jadot-volnay-1-cru-bourgogne-cote-de-beaune.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
-      "why": ""
-    },
-    {
-      "producer": "Domaine Sérafin",
-      "wine": "Gevrey-Chambertin",
-      "appellation": "Gevrey-Chambertin",
-      "vintage": "2023",
-      "colour": "rod",
-      "offerPrice": "597,35 kr.",
-      "normalPrice": "919,00 kr.",
-      "priceNote": "pr. flaske; Laudrup skriver 'SPAR 35%'",
-      "discountPct": 35,
-      "minPurchase": "Ikke oplyst",
       "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0)",
       "retailer": "Laudrup Vin",
-      "url": "https://laudrup.dk/products/domaine-serafin-gevrey-chambertin",
-      "image": null,
+      "url": "https://laudrup.dk/products/paul-gauffroy-saint-romain-blanc",
+      "image": "https://laudrup.dk/cdn/shop/files/001-001-PaulGauffroySaintRomainBlanc.png?v=1789378035",
       "why": ""
     },
     {
@@ -123,6 +106,23 @@
       "why": ""
     },
     {
+      "producer": "Domaine Nicolas Rossignol",
+      "wine": "Savigny-lès-Beaune",
+      "appellation": "Savigny-lès-Beaune",
+      "vintage": "2023",
+      "colour": "rod",
+      "offerPrice": "419,00 kr.",
+      "normalPrice": "699,00 kr.",
+      "priceNote": "pr. flaske; Laudrup skriver 'SPAR 41%'",
+      "discountPct": 40,
+      "minPurchase": "1 flaske",
+      "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0)",
+      "retailer": "Laudrup Vin",
+      "url": "https://laudrup.dk/products/nicolas-rossignol-savigny-les-beaune",
+      "image": null,
+      "why": ""
+    },
+    {
       "producer": "Marchand-Tawse",
       "wine": "Pommard Les Saussilles",
       "appellation": "Pommard",
@@ -130,7 +130,7 @@
       "colour": "rod",
       "offerPrice": "475,00 kr.",
       "normalPrice": "690,00 kr.",
-      "priceNote": "pr. flaske",
+      "priceNote": "pr. flaske; Erik Sørensen skriver 'SPAR 31%'",
       "discountPct": 31,
       "minPurchase": "1 flaske",
       "validUntil": "31. december",
@@ -140,20 +140,20 @@
       "why": ""
     },
     {
-      "producer": "Paul Gauffroy",
-      "wine": "Saint-Romain Blanc",
-      "appellation": "Saint-Romain",
-      "vintage": "2024",
-      "colour": "hvid",
-      "offerPrice": "245,00 kr.",
-      "normalPrice": "489,00 kr.",
-      "priceNote": "pr. flaske; Laudrup skriver 'SPAR 50%'",
-      "discountPct": 50,
+      "producer": "Domaine Sorine",
+      "wine": "Maranges 1er Cru Clos Roussots",
+      "appellation": "Maranges 1er Cru",
+      "vintage": "2022",
+      "colour": "rod",
+      "offerPrice": "269,00 kr.",
+      "normalPrice": "390,00 kr.",
+      "priceNote": "pr. flaske; Jysk Vin angiver 93 point fra Vinbladet",
+      "discountPct": 31,
       "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0)",
-      "retailer": "Laudrup Vin",
-      "url": "https://laudrup.dk/paul-gauffroy-saint-romain",
-      "image": "https://laudrup.dk/cdn/shop/files/001-001-PaulGauffroySaintRomainBlanc.png?v=1789378035",
+      "validUntil": "Ikke oplyst (nedtælling står på 0); få på lager",
+      "retailer": "Jysk Vin",
+      "url": "https://www.jyskvin.dk/maranges-1er-cru-clos-roussots-2022-1530436",
+      "image": "https://www.jyskvin.dk/image/cache/data/products/1530436-320x900.jpg",
       "why": ""
     },
     {
@@ -164,7 +164,7 @@
       "colour": "rod",
       "offerPrice": "199 kr.",
       "normalPrice": "339 kr.",
-      "priceNote": "pr. flaske; Vinoverset 94, Vinexpressen.dk og Flaskehalsen 93 ifølge Kjær & Sommerfeldt",
+      "priceNote": "pr. flaske",
       "discountPct": 41,
       "minPurchase": "1 flaske",
       "validUntil": "Ikke oplyst",
@@ -174,7 +174,20 @@
       "why": ""
     }
   ],
-  "checkedRetailers": ["Supervin", "Jysk Vin", "Andrup Vin", "Erik Sørensen Vin", "Kjær & Sommerfeldt", "Theis Vine", "Laudrup Vin", "Vinova", "Philipson Wine"],
-  "unreachable": ["Bichel (tilbuds- og producentsider gav serverfejl)", "Vinspecialisten (søgning fandt ingen webshop- eller tilbudsside med Bourgogne)"],
-  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden; rabatten er beregnet ud fra de to viste priser og kan afvige med 1 procentpoint fra forhandlerens egen 'SPAR'-angivelse. Kritikerpoint nævnes kun, hvor forhandleren selv angiver dem. Kun Erik Sørensen angiver en slutdato (t.o.m. 31/12); Laudrups udsalgsnedtælling står på 0, selvom tilbudspriserne stadig vises. Supervin viste kun 6-flaskers priser uden overstreget pris, Jysk Vin mest små mængderabatter (Denis Carrés tidsbegrænsede tilbud havde nedtælling på 0), Andrup Vins og Philipsons tilbudssider viste ingen enkeltvine, og Theis Vines Glantenay Volnay 1er Cru Les Brouillards er udeladt, da 599,95 kr. kræver køb af 3 fl. og normalprisen var tvetydig. Dækningen er ufuldstændig: kun første side af lange lister blev læst, nogle produktsider kunne ikke hentes, og flere sider (bl.a. Vinova, Laudrup og Kjær & Sommerfeldt) var gemte kopier fra 11.–12. december. Tjek prisen hos forhandleren før køb."
+  "checkedRetailers": [
+    "Supervin",
+    "Jysk Vin",
+    "Andrup Vin",
+    "Erik Sørensen Vin",
+    "Kjær & Sommerfeldt",
+    "Theis Vine",
+    "Laudrup Vin",
+    "Vinova",
+    "Philipson Wine"
+  ],
+  "unreachable": [
+    "Bichel (tilbudssiden viser et Bourgogne-filter, men produkterne kunne ikke hentes)",
+    "Vinspecialisten (ingen webshop- eller tilbudsside med Bourgogne fundet)"
+  ],
+  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden; rabatten er beregnet ud fra de to viste priser og kan afvige med 1 procentpoint fra forhandlerens egen 'SPAR'-angivelse. Kritikerpoint nævnes kun, hvor forhandleren selv angiver dem. Kun Erik Sørensen angiver en slutdato (t.o.m. 31/12); Laudrups og Jysk Vins nedtællinger står på 0, selvom tilbudspriserne stadig vises. Supervin viste kun 6-flaskers priser uden overstreget pris og er derfor udeladt; Andrup Vin havde kun en Bourgogne-smagekasse (799 kr., før 1.386 kr.); Philipsons Bourgogne-tilbudsside viste ingen produkter. Dækningen er ufuldstændig: kun første side af lange lister blev læst, flere produktsider kunne ikke hentes (derfor mangler to flaskebilleder), og nogle sider var gemte kopier fra 13.–14. december. Tjek prisen hos forhandleren før køb."
 }
