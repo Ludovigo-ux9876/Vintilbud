@@ -1,6 +1,6 @@
 {
   "example": false,
-  "dateLabel": "Onsdag 16. december 2026",
+  "dateLabel": "Torsdag 17. december 2026",
   "headline": "10 gode Bourgogne-tilbud er fundet hos 7 forhandlere; bedst er Jean-Michel Gaunoux Volnay 1er Cru Les Brouillards 2016 til 395 kr. (før 705 kr.) hos Vinova.",
   "offers": [
     {
@@ -14,7 +14,7 @@
       "priceNote": "pr. flaske ved køb af 1",
       "discountPct": 44,
       "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst",
+      "validUntil": "Ikke oplyst; på lager ved tjek",
       "retailer": "Vinova",
       "url": "https://vinova.dk/vin/jean-michel-gaunoux-volnay-1er-cru-les-brouillards-2016/",
       "image": "https://vinova.dk/wp-content/uploads/2022/03/JM-Gaunoux-Volnay-Brouillards.png",
@@ -52,7 +52,7 @@
       "retailer": "Laudrup Vin",
       "url": "https://laudrup.dk/products/domaine-serafin-gevrey-chambertin",
       "image": null,
-      "why": "Sjældent tilbud på en af Gevrey-Chambertins mest anerkendte producenter."
+      "why": "Vin fra en anerkendt Gevrey-Chambertin-producent til 35 % under normalprisen, uden krav om flere flasker."
     },
     {
       "producer": "Maison Louis Jadot",
@@ -82,7 +82,7 @@
       "priceNote": "pr. flaske; Laudrup skriver 'SPAR 41%'",
       "discountPct": 40,
       "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0); 25 på lager ved tjek",
+      "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0); 25 på lager ved tjek 15. december",
       "retailer": "Laudrup Vin",
       "url": "https://laudrup.dk/nicolas-rossignol-volnay-1-cru-mitants",
       "image": "https://laudrup.dk/cdn/shop/files/001-001-NicolasRossignolVolnay1.CruMitants.png?v=1789377861&width=1800",
@@ -106,6 +106,23 @@
       "why": ""
     },
     {
+      "producer": "Domaine Jean-Michel Guillon",
+      "wine": "Gevrey-Chambertin Cuvée Alexis",
+      "appellation": "Gevrey-Chambertin",
+      "vintage": "2024",
+      "colour": "rod",
+      "offerPrice": "549,95 kr.",
+      "normalPrice": "839,95 kr.",
+      "priceNote": "pr. flaske; Theis Vine skriver 'SPAR 35%'",
+      "discountPct": 35,
+      "minPurchase": "1 flaske",
+      "validUntil": "Ikke oplyst",
+      "retailer": "Theis Vine",
+      "url": "https://www.theis-vine.dk/products/gevrey-chambertin-cuvee-alexis-domaine-jean-michel-guillon?variant=68300072026503",
+      "image": "https://www.theis-vine.dk/cdn/shop/files/65999-1787052817.png?v=1795442786&width=400",
+      "why": ""
+    },
+    {
       "producer": "Marchand-Tawse",
       "wine": "Pommard Les Saussilles",
       "appellation": "Pommard",
@@ -120,23 +137,6 @@
       "retailer": "Erik Sørensen Vin",
       "url": "https://eriksorensenvin.dk/produkter/rodvin-frankrig-bourgogne-marchand-tawse-pommard-les-saussilles-2022",
       "image": "https://checkout.eriksorensenvin.dk/wp-content/uploads/2026/05/rodvin-frankrig-bourgogne-marchand-tawse-pommard-les-saussilles-for.png",
-      "why": ""
-    },
-    {
-      "producer": "AJ Vaona",
-      "wine": "Vosne-Romanée",
-      "appellation": "Vosne-Romanée",
-      "vintage": "2023",
-      "colour": "rod",
-      "offerPrice": "779,00 kr.",
-      "normalPrice": "1.559,00 kr.",
-      "priceNote": "pr. flaske; Laudrup skriver 'SPAR 51%'",
-      "discountPct": 50,
-      "minPurchase": "1 flaske",
-      "validUntil": "Ikke oplyst (udsalgets nedtælling står på 0); kun 4 på lager ved tjek",
-      "retailer": "Laudrup Vin",
-      "url": "https://laudrup.dk/aj-vaona-vosne-romanee",
-      "image": "https://laudrup.dk/cdn/shop/files/001-001-AJVaonaVosne-Romanee.png?v=1789378010",
       "why": ""
     },
     {
@@ -187,8 +187,8 @@
     "Løgismose"
   ],
   "unreachable": [
-    "Philipson Wine (tilbudssiden for Bourgogne kunne ikke hentes; øvrige sider viste ingen enkelte vine eller priser)",
+    "Philipson Wine (siderne kunne ikke hentes)",
     "Vinspecialisten (ingen webshop- eller tilbudsside med Bourgogne fundet)"
   ],
-  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden. Undtagelse: Hos Supervin er det prisen ved køb af 1 flaske, og tilbudsprisen kræver 6 flasker. Rabatten er beregnet ud fra de to viste priser og kan afvige med 1 procentpoint fra forhandlerens egen 'SPAR'-angivelse. Kritikerpoint nævnes kun, hvor forhandleren angiver kilden. Kun tilbuddet hos Erik Sørensen Vin har en oplyst slutdato; Laudrups nedtælling står på 0, selvom tilbudspriserne stadig vises. Gårsdagens bedste tilbud, Gaunoux' Volnay Clos des Chênes 2016, er taget ud, fordi Vinovas oversigter nu viser 'Ikke på lager'. Vinova oplyser, at flaskebilledet til Les Brouillards ikke viser selve vinen. Dækningen er ufuldstændig: Kun første side af lange lister blev læst. Andrup Vins lister viste ingen enkelte vine, kun en smagekasse (799 kr., før 1.386 kr.). Hos Bichel kunne tilbudssiden ikke hentes; kun to producentsider blev læst, og de viste mindre mængderabatter. Løgismose havde primært medlemspriser ved 6 flasker. Flere produktsider blev ikke åbnet, så nogle priser stammer fra forhandlerens oversigtssider. Billedet til Jadots Beaune stammer fra en tidligere kontrol, og billedet til Sérafin mangler. Nogle sider, bl.a. hos Laudrup og Supervin, var gemte kopier fra 15. december. Tjek pris og lager hos forhandleren før køb."
+  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden. Undtagelse: Hos Supervin er det prisen ved køb af 1 flaske, og tilbudsprisen kræver 6 flasker. Rabatten er beregnet ud fra de to viste priser og kan afvige med 1 procentpoint fra forhandlerens egen 'SPAR'-angivelse. Kritikerpoint nævnes kun, hvor forhandleren angiver kilden. Kun tilbuddet hos Erik Sørensen Vin har en oplyst slutdato; nedtællingen hos Laudrup og Jysk Vin står på 0, selvom tilbudspriserne stadig vises. Dækningen er ufuldstændig: Kun første side af de fleste lange lister blev læst. Andrup Vins oversigter viste ingen enkelte vine; kun en smagekasse og én enkelt vin kunne læses. Hos Bichel nævner tilbudssiden 27 Bourgogne-tilbud, men selve vinene kunne ikke læses; kun to producentsider gav priser. Løgismose havde mest medlemspriser og mængdepriser ved 6 flasker. Produktsiderne for Sérafin, Meursault, Gevrey-Chambertin Cuvée Alexis og Pouilly-Vinzelles blev ikke åbnet; deres priser stammer fra forhandlernes oversigtssider, og lagerstatus er ikke bekræftet. Billedet til Sérafin mangler. Oplysningerne fra Supervin og Erik Sørensen Vin stammer fra gemte kopier fra 15.-16. december. Tjek pris og lager hos forhandleren før køb."
 }
