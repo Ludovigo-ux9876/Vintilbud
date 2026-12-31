@@ -1,15 +1,23 @@
 {
   "example": false,
-  "dateLabel": "Onsdag 30. december 2026",
-  "headline": "10 gode Bourgogne-tilbud er fundet hos 5 forhandlere; bedst er Louis Jadot Beaune 1er Cru Aux Cras 2020 til 399 kr. (før 689 kr.) hos Kjær & Sommerfeldt.",
+  "dateLabel": "Torsdag 31. december 2026",
+  "headline": "10 gode Bourgogne-tilbud er fundet hos 6 forhandlere; bedst er Philippe et Arnaud Dubreuil Aloxe-Corton 1er Cru Les Paulands 2021 til 369,95 kr. (før 599 kr.) hos Andrup Vin.",
   "offers": [
+    {
+      "producer": "Philippe et Arnaud Dubreuil", "wine": "Aloxe-Corton 1er Cru Les Paulands", "appellation": "Aloxe-Corton 1er Cru", "vintage": "2021",
+      "colour": "rod", "offerPrice": "369,95 kr.", "normalPrice": "599 kr.", "priceNote": "pr. flaske ved køb af 1",
+      "discountPct": 38, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Andrup Vin",
+      "url": "https://www.andrupvin.dk/philippe-et-arnaud-dubreuil-aloxe-corton-1er-cru-les-paulands-2021",
+      "image": "https://res.cloudinary.com/dztkmcazb/image/upload/e_background_removal/c_lpad,dpr_2.0,f_auto,h_512,q_auto,w_512/v1/media/catalog/product/1/6/16-aloxecorton.jpg?_i=AB",
+      "why": "Premier Cru tæt på Corton til under 370 kr. med 93 point i Sprit Nyt og 94+ i Vinexpressen (ifølge forhandleren)."
+    },
     {
       "producer": "Maison Louis Jadot", "wine": "Beaune 1er Cru Aux Cras", "appellation": "Beaune 1er Cru", "vintage": "2020",
       "colour": "rod", "offerPrice": "399 kr.", "normalPrice": "689 kr.", "priceNote": "pr. flaske ved køb af 1",
       "discountPct": 42, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Kjær & Sommerfeldt",
       "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-2020/p-1030724/",
       "image": "https://cdn.kjaersommerfeldt.dk/products/1030724/rodvin-frankrig-maison-louis-jadot-beaune-1-cru-aux-cras-bourgogne-cote-de-beaune-front.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
-      "why": "Premier Cru fra et stærkt hus med 94 point fra James Suckling (ifølge forhandleren) til under 400 kr."
+      "why": "Premier Cru fra et stærkt hus i en god årgang med 94 point fra James Suckling (ifølge forhandleren)."
     },
     {
       "producer": "Stéphanie & Vincent Michelet", "wine": "Chablis Grand Cru Valmur", "appellation": "Chablis Grand Cru", "vintage": "2023",
@@ -17,15 +25,15 @@
       "discountPct": 37, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Laudrup Vin",
       "url": "https://laudrup.dk/products/stephanie-vincent-michelet-chablis-grand-cru-valmur",
       "image": "https://laudrup.dk/cdn/shop/files/001-001-Stephanie_VincentMicheletChablisGrandCruValmur.png?v=1789376967",
-      "why": "Grand Cru Chablis under 600 kr.; forhandleren angiver kun 30 flasker tilbage."
+      "why": "Grand Cru-Chablis fra en af de bedste marker til under 600 kr.; kun 29 flasker tilbage ifølge siden."
     },
     {
       "producer": "Domaine François Gaunoux", "wine": "Meursault Clos le Meix Tavaux", "appellation": "Meursault", "vintage": "2023",
-      "colour": "hvid", "offerPrice": "599,95 kr.", "normalPrice": "1.039,95 kr.", "priceNote": "pr. flaske",
-      "discountPct": 42, "minPurchase": "Ikke oplyst", "validUntil": "Ikke oplyst", "retailer": "Theis Vine",
+      "colour": "hvid", "offerPrice": "599,95 kr.", "normalPrice": "1.039,95 kr.", "priceNote": "pr. flaske ved køb af 1",
+      "discountPct": 42, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Theis Vine",
       "url": "https://www.theis-vine.dk/products/meursault-clos-le-meix-tavaux-domaine-francois-gaunoux?variant=63223529931139",
       "image": "https://www.theis-vine.dk/cdn/shop/files/72511.png?v=1793821061&width=400",
-      "why": "Meursault fra en klassisk domaine med over 40 % rabat."
+      "why": ""
     },
     {
       "producer": "Domaine Nicolas Rossignol", "wine": "Volnay 1er Cru Les Mitans", "appellation": "Volnay 1er Cru", "vintage": "2022",
@@ -33,22 +41,6 @@
       "discountPct": 40, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Laudrup Vin",
       "url": "https://laudrup.dk/products/nicolas-rossignol-volnay-1-cru-mitans",
       "image": "https://laudrup.dk/cdn/shop/files/001-001-NicolasRossignolVolnay1.CruMitants.png?v=1789377861",
-      "why": ""
-    },
-    {
-      "producer": "Domaine Lignier-Michelot", "wine": "Bourgogne Rouge", "appellation": "Bourgogne", "vintage": "2023",
-      "colour": "rod", "offerPrice": "319 kr.", "normalPrice": "545 kr.", "priceNote": "pr. flaske ved køb af 1",
-      "discountPct": 41, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Kjær & Sommerfeldt",
-      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/domaine-lignier-michelot-bourgogne-rouge-bourgogne-cote-de-nuits-2023/p-1029286/",
-      "image": "https://cdn.kjaersommerfeldt.dk/products/1029286/rodvin-frankrig-bourgogne-pinot-noir-domaine-lignier-michelot-bourgogne-rouge.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
-      "why": ""
-    },
-    {
-      "producer": "Philippe le Hardi", "wine": "Santenay Rouge 1er Cru La Comme", "appellation": "Santenay 1er Cru", "vintage": "2020",
-      "colour": "rod", "offerPrice": "445,00 kr.", "normalPrice": "745,00 kr.", "priceNote": "pr. flaske ved køb af 1",
-      "discountPct": 40, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Laudrup Vin",
-      "url": "https://laudrup.dk/products/p-hardi-santenay-rouge-1er-cru-la-comme",
-      "image": null,
       "why": ""
     },
     {
@@ -60,6 +52,22 @@
       "why": ""
     },
     {
+      "producer": "Domaine Lignier-Michelot", "wine": "Bourgogne Rouge", "appellation": "Bourgogne", "vintage": "2023",
+      "colour": "rod", "offerPrice": "319 kr.", "normalPrice": "545 kr.", "priceNote": "pr. flaske ved køb af 1",
+      "discountPct": 41, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Kjær & Sommerfeldt",
+      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/domaine-lignier-michelot-bourgogne-rouge-bourgogne-cote-de-nuits-2023/p-1029286/",
+      "image": "https://cdn.kjaersommerfeldt.dk/products/1029286/rodvin-frankrig-bourgogne-pinot-noir-domaine-lignier-michelot-bourgogne-rouge.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
+      "why": ""
+    },
+    {
+      "producer": "Stéphanie & Vincent Michelet", "wine": "Chablis 1er Cru Mont de Milieu", "appellation": "Chablis 1er Cru", "vintage": "2024",
+      "colour": "hvid", "offerPrice": "289,00 kr.", "normalPrice": "459,00 kr.", "priceNote": "pr. flaske ved køb af 1",
+      "discountPct": 37, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Laudrup Vin",
+      "url": "https://laudrup.dk/products/stephanie-vincent-michelet-chablis-1-cru-mont-de-milieu-bout",
+      "image": null,
+      "why": ""
+    },
+    {
       "producer": "Paul Gauffroy", "wine": "Saint-Romain Blanc", "appellation": "Saint-Romain", "vintage": "2024",
       "colour": "hvid", "offerPrice": "245,00 kr.", "normalPrice": "489,00 kr.", "priceNote": "pr. flaske ved køb af 1",
       "discountPct": 50, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Laudrup Vin",
@@ -68,28 +76,19 @@
       "why": ""
     },
     {
-      "producer": "Maison Louis Jadot", "wine": "Fixin 1er Cru Clos de Chapitre", "appellation": "Fixin 1er Cru", "vintage": "2023",
-      "colour": "rod", "offerPrice": "349 kr.", "normalPrice": "559 kr.", "priceNote": "pr. flaske ved køb af 1",
-      "discountPct": 38, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Kjær & Sommerfeldt",
-      "url": "https://www.kjaersommerfeldt.dk/vin/roedvin/maison-louis-jadot-fixin-1-cru-clos-de-chapitre-bourgogne-cote-de-nuits-2023/p-1030517/",
-      "image": "https://cdn.kjaersommerfeldt.dk/products/1030517/rodvin-frankrig-maison-louis-jadot-fixin-1-cru-clos-de-chapitre-bourgogne-cote-de-nuits2.png?width=0&height=300&format=webp&quality=80&rmode=Crop",
-      "why": ""
-    },
-    {
-      "producer": "Domaine Jean-Michel Guillon", "wine": "Gevrey-Chambertin Cuvée Alexis", "appellation": "Gevrey-Chambertin", "vintage": "2024",
-      "colour": "rod", "offerPrice": "549,95 kr.", "normalPrice": "839,95 kr.", "priceNote": "pr. flaske ved køb af 1",
-      "discountPct": 35, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Theis Vine",
-      "url": "https://www.theis-vine.dk/products/gevrey-chambertin-cuvee-alexis-domaine-jean-michel-guillon?variant=68300072026503",
-      "image": "https://www.theis-vine.dk/cdn/shop/files/65999-1787052817.png?v=1795442786&width=400",
+      "producer": "Philippe et Arnaud Dubreuil", "wine": "Savigny-lès-Beaune 1er Cru Les Vergelesses", "appellation": "Savigny-lès-Beaune 1er Cru", "vintage": "2023",
+      "colour": "rod", "offerPrice": "329,95 kr.", "normalPrice": "449 kr.", "priceNote": "pr. flaske ved køb af 1",
+      "discountPct": 27, "minPurchase": "1 flaske", "validUntil": "Ikke oplyst", "retailer": "Andrup Vin",
+      "url": "https://www.andrupvin.dk/philippe-et-arnaud-dubreuil-savigny-les-beaune-1er-cru-les-vergelesses-2023",
+      "image": "https://res.cloudinary.com/dztkmcazb/image/upload/e_background_removal/c_lpad,dpr_2.0,f_auto,h_512,q_auto,w_512/v1/media/catalog/product/1/1/11-savignyvergelesses_1.jpg?_i=AB",
       "why": ""
     }
   ],
   "checkedRetailers": ["Supervin", "Jysk Vin", "Andrup Vin", "Erik Sørensen Vin", "Kjær & Sommerfeldt", "Theis Vine", "Bichel", "Laudrup Vin", "Vinova", "Philipson Wine", "Vinspecialisten"],
   "unreachable": [
-    "Andrup Vin (delvist: Bourgogne-kategorien og tilbudssiden viste ingen produkter, så ingen priser kunne læses)",
-    "Bichel (tilbudssiden blokerer automatisk adgang)",
-    "Philipson Wine (siderne kunne ikke hentes, da sitets regler for automatisk adgang ikke kunne læses)",
-    "Vinspecialisten (ingen webshop med Bourgogne-tilbud fundet; kun lokale butikssider)"
+    "Bichel (delvist: tilbudssiden viser 27 Bourgogne-tilbud, men filtersiden med produkterne kunne ikke hentes)",
+    "Philipson Wine (delvist: lagersalgssiderne viste ingen enkeltvine eller priser, og flere sider kunne ikke hentes)",
+    "Vinspecialisten (ingen webshop med Bourgogne-tilbud fundet)"
   ],
-  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden. Rabatten er beregnet ud fra de to viste priser og kan afvige 1 procentpoint fra forhandlerens egen angivelse. Kritikerpoint nævnes kun, hvor forhandleren angiver kilden. Ingen af de valgte tilbud har en oplyst slutdato. Begrænsninger: Flere sider blev leveret som gemte kopier fra 29.–30. december, og kun første side af lange lister blev læst. Supervins Bourgogne-udsalg viser kun 1- og 6-flaskerspriser uden førpris og er fravalgt. Jysk Vins Bourgogne-tilbud er fravalgt, da alle nedtællinger stod på 0. Erik Sørensen Vins Pommard Les Saussilles er udsolgt og fravalgt. Theis Vines Glantenay Volnay 1er Cru Les Brouillards 2023 koster 599,95 kr. kun ved 3 fl. (869,95 kr. for 1) og er ikke medtaget. Vinova oplyser, at flaskebilledet ikke viser den aktuelle årgang. Billede mangler for Philippe le Hardi. Tjek pris og lager hos forhandleren før køb."
+  "note": "Den overstregede pris er forhandlerens egen før- eller normalpris som vist på siden. Rabatten er beregnet ud fra de to viste priser og kan afvige 1 procentpoint fra forhandlerens egen angivelse. Kritikerpoint nævnes kun, hvor forhandleren angiver kilden. Ingen af de valgte tilbud har en oplyst slutdato. Begrænsninger: Flere sider blev leveret som gemte kopier fra 30.–31. december, og kun første side af lange lister blev læst. Supervins Bourgogne-tilbud er kun 6-flaskerspriser på enklere vine og er fravalgt. Jysk Vins Bourgogne-tilbud er fravalgt, da alle nedtællinger stod på 0. Erik Sørensen Vins Bourgogne-tilbud (Nicolas-Gauffroy, ved 2 fl.) udløber i dag 31/12 og er ikke medtaget. Andrup Vins Bourgogne-kategori viste ingen produkter; tilbuddene er fundet via produktsider. Andrup oplyser en højere blandekassepris end enkeltflaskeprisen. Vinova oplyser, at flaskebilledet ikke viser den aktuelle årgang. Billede mangler for Michelet Mont de Milieu. Tjek pris og lager hos forhandleren før køb."
 }
